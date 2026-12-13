@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="ru" class="scroll-smooth">
 <head>
   <meta charset="UTF-8">
@@ -2309,5 +2309,7 @@
     })();
   </script>
 <script src="/wa-track.js" defer data-site="xmas"></script>
+<style>body{-webkit-user-select:none;user-select:none}input,textarea{-webkit-user-select:text;user-select:text}img{-webkit-user-drag:none}</style>
+<script>document.addEventListener("contextmenu",function(e){if(!e.target.closest("input,textarea"))e.preventDefault()});document.addEventListener("dragstart",function(e){if(e.target.tagName==="IMG")e.preventDefault()});document.addEventListener("keydown",function(e){if((e.ctrlKey||e.metaKey)&&["c","u","s"].includes(e.key.toLowerCase())&&!e.target.closest("input,textarea"))e.preventDefault()});</script>
 </body>
 </html>
